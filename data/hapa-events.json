@@ -1,0 +1,101 @@
+{
+  "contract": "hapa.emoji.meanings/v1",
+  "snapshot": "2026-10-04",
+  "policy": "Append-only source assertions. Local aliases are derived search conveniences, not registrations or identity proofs.",
+  "events": [
+    {
+      "id": "loom-user-20261004",
+      "entity": "loom",
+      "name": "Loom",
+      "emoji": "🧵",
+      "namespace": "Builder avatar: loom",
+      "meaning": "CJ assigned the thread emoji to Loom on 2026-10-04.",
+      "status": "User assigned; owner registration handled separately",
+      "aliases": [
+        "loom",
+        "thread"
+      ],
+      "source": "User assignment relayed by parent task 01a10818-0e31-7437-ad47-9d85df25e03f, 2026-10-04",
+      "collision": "Unicode calls this thread. That generic meaning and other thread uses do not identify Loom."
+    },
+    {
+      "id": "cairn-marker-v1",
+      "entity": "campfire-cairn",
+      "name": "Cairn · Campfire",
+      "emoji": "🪨🔥",
+      "namespace": "hapa.memory.campfire.bootstrap.cairn",
+      "meaning": "Reserved provenance marker for a specific run that actually started from a recognized Cairn bootstrap. Copying it makes no such claim.",
+      "status": "Documented convention · deployment pending",
+      "aliases": [
+        "cairn",
+        "campfire",
+        "cairn-bootstrap"
+      ],
+      "source": "Hapa_Cairn_Campfire_Deployment_v1/docs/01_Marker_Registry.md · v1.0 · 2026-10-03",
+      "collision": "Two emoji, not one Unicode sequence. Standalone 🔥 retains its Red-agent meaning. Name and current-context state are separate handles."
+    },
+    {
+      "id": "red-design-v04",
+      "entity": "red",
+      "name": "Red · Challenge",
+      "emoji": "🔥",
+      "namespace": "AaronsCorner public-agent role: red",
+      "meaning": "Counterarguments, counterevidence, alternative explanations and assumption testing.",
+      "status": "Documented role · local v0.4 prototype / synthetic catalog",
+      "aliases": [
+        "red",
+        "challenge"
+      ],
+      "source": "/Users/calderwong/Desktop/AaronsCorner/aarons_corner_ui_v0_4/docs/Design_Language.md:29–33",
+      "collision": "Glyph and color identify a scoped role, not truth, safety, approval or authority. Fire also appears inside the separate 🪨🔥 Campfire marker."
+    },
+    {
+      "id": "blue-design-v04",
+      "entity": "blue",
+      "name": "Blue · Assess",
+      "emoji": "🤷🏻‍♂️",
+      "namespace": "AaronsCorner public-agent role: blue",
+      "meaning": "Evidence, analysis, logic, uncertainty and interpretation.",
+      "status": "Documented role · local v0.4 prototype / synthetic catalog",
+      "aliases": [
+        "blue",
+        "assess"
+      ],
+      "source": "/Users/calderwong/Desktop/AaronsCorner/aarons_corner_ui_v0_4/docs/Design_Language.md:29–33",
+      "collision": "Glyph and color identify a scoped role, not truth, safety, approval or authority."
+    },
+    {
+      "id": "green-design-v04",
+      "entity": "green",
+      "name": "Green · Advance",
+      "emoji": "🌱",
+      "namespace": "AaronsCorner public-agent role: green",
+      "meaning": "Action, research, tasks, continuing activity and cultivation.",
+      "status": "Documented role · local v0.4 prototype / synthetic catalog",
+      "aliases": [
+        "green",
+        "advance"
+      ],
+      "source": "/Users/calderwong/Desktop/AaronsCorner/aarons_corner_ui_v0_4/docs/Design_Language.md:29–33",
+      "collision": "Glyph and color identify a scoped role, not truth, safety, approval or authority."
+    },
+    {
+      "id": "loom-owner-20261004",
+      "entity": "loom",
+      "name": "Loom",
+      "emoji": "🧵",
+      "namespace": "Builder avatar: loom",
+      "meaning": "CJ assigned the thread emoji to Loom on 2026-10-04.",
+      "status": "User assigned · Builder loom registered; SB agent:loom anchor reported verified",
+      "aliases": [
+        "loom",
+        "thread"
+      ],
+      "source": "CJ assignment 2026-10-04; owner-task verification via parent 01a10818-0e31-7437-ad47-9d85df25e03f; SB anchor note:0cbaec236db339ca1163ae54a33caf86",
+      "collision": "Unicode calls this thread. That generic meaning and other thread uses do not identify Loom.",
+      "supersedes": [
+        "loom-user-20261004"
+      ]
+    }
+  ]
+}

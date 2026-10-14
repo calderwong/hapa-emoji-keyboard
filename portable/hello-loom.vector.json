@@ -1,0 +1,11 @@
+{
+  "carrier": "🧵",
+  "content": "Hello Loom",
+  "kind": "note",
+  "bytes": 623,
+  "codepoints": 156,
+  "inlineSha256": "3f09c99367d5ab384cd639156efebbd0fb9f69ee5f460570e297cddd0795b6be",
+  "payloadSha256": "b306de68c49e05acdc09f767e84f8543dec045c5ecaea413dbc73fa020b8b122",
+  "inlineUtf8Base64": "8J+nteKBo/OggajzoIGh86CBsPOggaHzoICx86CArvOggaXzoIG586CBivOggLLzoIGJ86CBqvOgga/zoIG486CBjPOggYPzoIGK86CBqvOggZnzoIGY86CBivOggbnzoIGh86CBl/OggZbzoIG586CBifOggarzoIGv86CBqfOggLjzoIGK86CArfOgga7zoIG086CBk/OggYnzoIGz86CBifOgga3zoIG086CBsPOggaLzoIGt86CBkfOgganzoIGP86CBqfOggYrzoIG186CBovOggLPzoIGS86CBrPOggYnzoIGp86CBt/OgganzoIGZ86CAsvOggLnzoIG186CBpPOggYfzoIGW86CBtfOggaTzoIGD86CBifOggLbzoIGJ86CBq/OggajzoIGs86CBovOggYfzoIG486CBtvOggYnzoIGF86CBuPOggbbzoIGi86CAsvOggLDzoIGp86CBpvOggZHzoICu86CBovOggLPzoICw86CAtvOggaTzoIGl86CAtvOggLjzoIGj86CAtPOggLnzoIGl86CAsPOggLXzoIGh86CBo/OggaTzoIGj86CAsPOggLnzoIGm86CAt/OggLbzoIC386CBpfOggLjzoIC086CBpvOggLjzoIC186CAtPOggLPzoIGk86CBpfOggaPzoICw86CAtPOggLXzoIGj86CAtfOggaXzoIGj86CBofOggaXzoIGh86CAtPOggLHzoICz86CBpPOggaLzoIGj86CAt/OggLPzoIGm86CBofOggLDzoICy86CAsPOggaLzoIC486CBovOggLHzoICy86CAsvOggb8=",
+  "expectedState": "valid"
+}

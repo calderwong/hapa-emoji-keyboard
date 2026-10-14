@@ -1,0 +1,99 @@
+{
+  "id": "hapa-emoji-keyboard",
+  "name": "Hapa Emoji Keyboard",
+  "stage": "prototype",
+  "owner": "hapa-emoji-keyboard",
+  "intention": "Fast local emoji search/copy with scoped Hapa meanings and auditable metadata",
+  "interfaces": {
+    "desktop": "~/Applications/Hapa Emoji Keyboard.app",
+    "desktopContract": "docs/DESKTOP.md",
+    "optionalWebUI": "http://127.0.0.1:8796/",
+    "health": "http://127.0.0.1:8796/health",
+    "capabilities": "http://127.0.0.1:8796/capabilities",
+    "cli": "node cli.mjs",
+    "deepLink": "http://127.0.0.1:8796/?q=:loom:",
+    "memoryContract": "docs/MEMORY.md"
+  },
+  "runtime": {
+    "desktop": "Self-contained arm64 app; no server or listening port",
+    "web": "Optional: node server.mjs; not started by desktop app",
+    "autostart": false
+  },
+  "source": "README.md",
+  "contract": "docs/CONTRACT.md",
+  "registration": "Local manifest only; owner registration separately coordinated",
+  "privateOwnerAccess": "Explicit same-user fixed CLI for emoji memory only; no grant",
+  "unicodeVersion": "18.0",
+  "stateOwners": {
+    "catalog": "Unicode reference snapshot",
+    "meanings": "native sources; append-only projection",
+    "preferences": "desktop app profile or independent browser origin",
+    "metadataDrafts": "page memory only",
+    "savedStrings": "Append-only localStorage revisions",
+    "customTerms": "Append-only exact-entry localStorage terms",
+    "emojiMemory": "Existing Second Brain additive emoji route; explicit user actions"
+  },
+  "owner_id": "hapa-emoji-keyboard",
+  "kind": "tool",
+  "use_cases": [
+    "Find and explicitly copy exact emoji/marks",
+    "Compose reusable strings with inspectable metadata",
+    "Copy user-added hidden text and retain exact memory provenance",
+    "Uncover supported received envelopes locally"
+  ],
+  "non_goals": [
+    "OS keyboard replacement or input hooks",
+    "Global clipboard monitoring",
+    "All arbitrary Unicode characters as emoji",
+    "Cloud publishing or security grants"
+  ],
+  "source_ref": {
+    "path": "/Users/calderwong/Documents/Codex/2026-10-04/task-5/hapa-emoji-keyboard",
+    "revision": "v0.3.3 local working tree; no Git commit (author unconfigured)"
+  },
+  "docs": [
+    "README.md",
+    "AGENTS.md",
+    "docs/CONTRACT.md",
+    "docs/API.md",
+    "docs/CLI.md",
+    "docs/FEATURE_PARITY.md",
+    "docs/MEMORY.md",
+    "docs/DESKTOP.md"
+  ],
+  "dependencies": {
+    "desktop": "Electron 44.5.1 bundled arm64",
+    "optionalWebCLI": "Node >=22",
+    "memory": "/usr/bin/python3 and existing owner emoji_memory.py/db",
+    "fonts": "macOS emoji font"
+  },
+  "write_owner": {
+    "profile": "hapa-emoji-keyboard",
+    "emojiMemory": "hapa-second-brain fixed existing CLI",
+    "clipboard": "explicit keyboard UI action"
+  },
+  "privacy": "Local only. Copy ledger contains exact user-added text and clipboard payload by explicit user authorization. No monitoring/network publishing.",
+  "launch_eligibility": "Local desktop app ready; optional reference web server manual only; no autostart",
+  "activation_state": {
+    "desktop": "installed",
+    "http": "optional manual preview; not app-started",
+    "memory": "owner installed; explicit action only"
+  },
+  "verification": {
+    "date": "2026-10-04",
+    "scope": "33 regression tests, local browser/native UI, isolated owner writes, live read-only memory",
+    "result": "see docs/V031_VERIFICATION.md and evidence; actual ChatGPT roundtrip unverified"
+  },
+  "limitations": [
+    "Local ad-hoc signature; not notarized",
+    "Font and tag transport support depend on destination",
+    "Browser session protocol parity not implemented",
+    "Native fixed owner paths are CJ-specific",
+    "ChatGPT paste preservation unverified"
+  ],
+  "supersedes": [
+    "local build v0.3.0"
+  ],
+  "board_ref": null,
+  "board_ref_gap": "No verified board/card reference supplied; parent audit owns external registration."
+}

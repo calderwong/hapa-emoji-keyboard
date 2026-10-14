@@ -1,0 +1,10 @@
+{
+  "format": "hapa.emoji.envelope/v1",
+  "payload": {
+    "v": 1,
+    "carrier": "🧵",
+    "kind": "note",
+    "content": "Hello Loom"
+  },
+  "sha256": "b306de68c49e05acdc09f767e84f8543dec045c5ecaea413dbc73fa020b8b122"
+}
