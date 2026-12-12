@@ -15,3 +15,12 @@
 General Hapa protocol compliance is not claimed. Owner/Wiki/board registration
 is separately coordinated by the parent audit; source manifest leaves unknown
 references explicit. Source integration never implies publication or canon.
+
+## Workflow verification
+
+These checks describe the source edition at `2de8b582906e`. They are instructions for comparing results. Runtime availability and user acceptance require separate evidence.
+
+
+| Capability | UI | API | CLI | Data source | Authorization | Verification | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Inspect supported lookup | Emoji search | Application service | `node cli.mjs capabilities` | Emoji and meaning definitions | Local reader | Compare a synthetic query with the actions advertised by the CLI | Clipboard changes separate |
