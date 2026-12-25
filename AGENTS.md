@@ -17,3 +17,7 @@ helpers; read docs/DESKTOP.md for its security and process boundary contract.
 Keep packaged releases versioned and do not overwrite a running .app.
 
 Shared entry path: [Hapa Shared Grounding](/Users/calderwong/Desktop/hapa/docs/HAPA_SHARED_GROUNDING.md) → [Agent Start](/Users/calderwong/Desktop/hapa/docs/AGENT_START.md) → [Protocol Standards](/Users/calderwong/Desktop/hapa/docs/HAPA_PROTOCOL_STANDARDS.md). Consult current sources; local summaries do not replace them.
+
+## Code and documentation always sync — 2026-12-25
+
+Push what you commit, at once. Code and documentation always sync to this repository's home on GitHub, public or private, and nobody asks Calder about it. Data that a running copy made follows `.hapa/sync.json`; without a rule it stays. Keys never go. Never force. The rule: [Code, documentation and data](https://github.com/calderwong/hapa/blob/main/docs/CODE_DOCS_AND_DATA.md).
