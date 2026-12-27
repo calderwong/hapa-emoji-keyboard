@@ -1,0 +1,26 @@
+{
+  "schema": "hapa.credit/1",
+  "name": "Hapa Emoji Keyboard",
+  "what": "Local-first emoji palette for macOS with Unicode search, Hapa meanings, saved strings, and portable metadata.",
+  "shelf": "prototype",
+  "license": "MIT",
+  "elsewhere": [],
+  "reserved": [
+    "The name Hapa and its signs",
+    "Music, pictures and Avatars as characters, unless their own Card says otherwise"
+  ],
+  "link": "https://github.com/calderwong/hapa",
+  "holds": [
+    {
+      "name": "Hapa.ai / Calder Wong"
+    }
+  ],
+  "made": [],
+  "contains": [],
+  "learned_from": [],
+  "parents": [],
+  "gaps": [
+    "Not filled in yet: what it is, who made it, what is in it from others, and who taught it",
+    "The emoji data keeps the Unicode license"
+  ]
+}
