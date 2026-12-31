@@ -1,6 +1,6 @@
 # Hapa Emoji Keyboard
 
-Source repository: [calderwong/hapa-emoji-keyboard](https://github.com/calderwong/hapa-emoji-keyboard) (private).
+Source repository: [calderwong/hapa-emoji-keyboard](https://github.com/calderwong/hapa-emoji-keyboard).
 GitHub contains source and reference data; packaged desktop apps remain local.
 
 Local first, standalone desktop palette for CJ. Open
@@ -63,7 +63,7 @@ Pins, recents, saved strings and metadata drafts never enter that server. The
 desktop memory panel can read and explicitly append to the existing local Second
 Brain emoji route. It creates no persistent grant. See docs/MEMORY.md.
 
-Shared entry path: [Hapa Shared Grounding](/Users/calderwong/Desktop/hapa/docs/HAPA_SHARED_GROUNDING.md) → [Agent Start](/Users/calderwong/Desktop/hapa/docs/AGENT_START.md) → [Protocol Standards](/Users/calderwong/Desktop/hapa/docs/HAPA_PROTOCOL_STANDARDS.md). Consult current sources; local summaries do not replace them.
+Shared entry path: [Hapa Shared Grounding](https://github.com/calderwong/hapa/blob/main/docs/HAPA_SHARED_GROUNDING.md) → [Agent Start](https://github.com/calderwong/hapa/blob/main/docs/AGENT_START.md) → [Protocol Standards](https://github.com/calderwong/hapa/blob/main/docs/HAPA_PROTOCOL_STANDARDS.md). Consult current sources; local summaries do not replace them.
 
 ## Fill, copy and uncover
 
